@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "688132019283",
+    "project_id": "baby-care-870be",
+    "storage_bucket": "baby-care-870be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:688132019283:android:3e3169a4be3f6d1f5162a6",
+        "android_client_info": {
+          "package_name": "com.example.babycare"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "688132019283-gsnv7vmu210e7v2fulq9l1pffuin7l11.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.babycare",
+            "certificate_hash": "fb1c860da5fe2b80b2604c85591ad9524f91f336"
+          }
+        },
+        {
+          "client_id": "688132019283-avr569kk43p76qsrgc6tslojdirg7eln.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAI4KCcpVt5YbMPMzWtrAA-TF3m7pl1hOg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "688132019283-avr569kk43p76qsrgc6tslojdirg7eln.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,47 @@
+name: babycare
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # बेतिया बेबीकेयर ऐप के पैकेजेस के लिए सही रेंज सेट की
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # 🔥 फायरबेस और बाकी मुख्य पैकेजेस
+  firebase_core: ^3.1.1
+  firebase_auth: ^5.1.2
+  google_sign_in: ^6.2.1
+  cloud_firestore: ^5.6.12
+  intl: ^0.20.2
+  google_maps_flutter: ^2.17.0
+  url_launcher: ^6.3.2
+  firebase_messaging: ^15.2.10
+  http: ^1.2.0 # 🚀 नया: ग्राहक को आर्डर अपडेट की लाइव घंटी/मैसेज भेजने के लिए पैकेज जोड़ा
+  
+  geolocator: ^13.0.2 # 📍 मैप लोकेशन ठीक करने के लिए जो हमने जोड़ा था
+  speech_to_text: ^7.4.0
+  geocoding: ^4.0.0
+  permission_handler: ^12.0.3
+  image_picker: ^1.2.2 # 📸 फिक्स: एडमिन पैनल में फोटो गैलरी खोलने के लिए पक्का मर्चेंट पैकेज जोड़ दिया
+  firebase_storage: ^12.4.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+# 🖼️ फिक्स: इसे बिल्कुल लाइन की शुरुआत से सटाकर लिख दिया है, अब एरर नहीं आएगा
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/baby_logo.png"
+
+flutter:
+  uses-material-design: true
